@@ -128,35 +128,35 @@ Linear Layer
 
 # ⚙️ Training Configuration
 
-| Parameter | Value |
-|-----------|------:|
-| Optimizer | Adam |
+| Parameter     |            Value |
+| ------------- | ---------------: |
+| Optimizer     |             Adam |
 | Loss Function | CrossEntropyLoss |
-| Batch Size | 32 |
-| Epochs | 25 |
-| Hidden Units | 32 |
-| Framework | PyTorch |
+| Batch Size    |               32 |
+| Epochs        |               25 |
+| Hidden Units  |               32 |
+| Framework     |          PyTorch |
 
 ---
 
 # 📊 Results
 
-| Metric | Value |
-|--------|------:|
+| Metric            |      Value |
+| ----------------- | ---------: |
 | Training Accuracy | **88.40%** |
-| Test Accuracy | **82.25%** |
-| Training Loss | **0.3268** |
-| Test Loss | **0.5466** |
+| Test Accuracy     | **82.25%** |
+| Training Loss     | **0.3268** |
+| Test Loss         | **0.5466** |
 
 ---
 
 # 📈 Learning Curves
 
-*(Insert your loss and accuracy plot here.)*
+_(Insert your loss and accuracy plot here.)_
 
-```markdown
+
 ![Loss Curves](images/training_Exp_2.png)
-```
+
 
 ---
 
@@ -168,9 +168,9 @@ The model performs well on vehicles while occasionally confusing visually simila
 - Cat ↔ Dog
 - Bird ↔ Frog
 
-```markdown
+
 ![Predictions](images/prediction.png)
-```
+
 
 ---
 
@@ -189,9 +189,9 @@ The confusion matrix provides detailed insight into class-wise performance.
   - Bird ↔ Frog
   - Deer ↔ Horse
 
-```markdown
+
 ![Confusion Matrix](images/confusion_matrix.png)
-```
+
 
 ---
 
