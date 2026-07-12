@@ -155,7 +155,7 @@ Linear Layer
 *(Insert your loss and accuracy plot here.)*
 
 ```markdown
-![Loss Curves](images/loss_curves.png)
+![Loss Curves](images/training_Exp_2.png)
 ```
 
 ---
