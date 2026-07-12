@@ -152,8 +152,6 @@ Linear Layer
 
 # 📈 Learning Curves
 
-_(Insert your loss and accuracy plot here.)_
-
 
 ![Loss Curves](images/training_Exp_2.png)
 
